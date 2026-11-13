@@ -1,5 +1,6 @@
 *.o
 *.out
 bin/
-
-
+*.txt
+*.dSYM
+.DS_Store
